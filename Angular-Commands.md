@@ -13,6 +13,9 @@ C:\Madhu\SpringBootAndAngularJsWorkspace\todo>ng generate component welcome     
 
 Make sure name is correct otherwise you have to change manual
 ***
-
+https://www.pluralsight.com/guides/one-and-two-way-data-binding-angular
+User Name: <input type="text" name="userName" id="userName" value="{{userName}}" [(ngModel)]='userName'/>
+Password: <input type="password" name="password" id="password" value="{{password}}"/>
+<button  (click)='handleLogin($event)'>Login</button>
 
 
